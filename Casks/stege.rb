@@ -1,6 +1,6 @@
 cask "stege" do
-  version "0.51.35"
-  sha256 "811ac2e02327849002d5e3e3fdb5c7e19506b371e583d4396fc49bc5ca4fdae4"
+  version "0.51.36"
+  sha256 "da146a51b5f3b8b0ae134d88441ab496738acc161d45e4ee18f5f7e8aad57ecf"
 
   url "https://github.com/xrhstosmour/stege/releases/download/v#{version}/Stege.zip"
   name "Stege"
